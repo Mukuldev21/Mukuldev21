@@ -5,7 +5,7 @@
 
 ## 💻 SDET | Test Automation | CI/CD | API Testing | Cloud | DevOps
 
-I'm a passionate Software Development Engineer in Test (SDET) with 3 years of experience building scalable test automation frameworks, integrating tests into CI/CD pipelines, and enhancing software reliability through DevOps practices.
+I'm a passionate Software Development Engineer in Test (SDET) with 4.5 years of experience building scalable test automation frameworks, integrating tests into CI/CD pipelines, and enhancing software reliability through DevOps practices.
 
 ## 🛠️ Skills & Technologies
 
